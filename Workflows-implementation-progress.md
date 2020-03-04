@@ -1,0 +1,23 @@
+* **Implemented**: Code is written, integration tests are prepared and passing, manually tested with the `dummy` datasets
+* **Tested**: Tested manually using the `real` datasets
+* **Documented**: Step-by-step workflow setup/usage instructions are provided
+
+| #  | Priority | Workflow                         | Implemented | Tested | Documented |
+|----|----------|----------------------------------|-------------|--------|------------|
+| 1  | High     | scRnaExpression_CellRanger_Fastq |     yes     |   yes  |[SCRnaExpressionCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/SCRnaExpressionCellRangerFastqWorkflow.md)|
+| 2  | High     | scImmuneProfile_CellRanger_Fastq |     yes     |   yes  | [SCRnaExpressionCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/SCImmuneProfileCellRangerFastqWorkflow.md)|
+| 3  | High     | RnaExpression_Fastq              |     yes     |   yes  |[SCRnaExpressionCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaExpressionFastqWorkflow.md)|
+| 4  | High     | DnaAmpliconVar_Fastq             |     yes     |   yes  |            |
+| 5  | High     | DnaCaptureVar_Fastq              |     yes     |   95%  |            |
+| 6  | Low      | RnaFusion_Fastq                  |     yes     |   30%  |            |
+| 7  | Low      | RnaExpressionBamWorkflow         |     yes     |   20%  |            |
+| 8  | Low      | DnaAmpliconVar_Bam               |     yes     |   no   |            |
+| 9  | Low      | DnaCaptureVar_Bam                |     yes     |   no   |            |
+| 10 | Low      | DnaWgsVar_Bam                    |     yes     |   no   |            |
+| 11 | Low      | Bam2Fastq                        |     yes     |   no   |            |
+| 12 | Low      | TcrRepertoire_Fastq              |     yes     |   no   |            |
+| 13 | Low      | HlaTyping_Fastq                  |     yes     |   no   |            |
+| 14 | Low      | scRnaExpression_Bam              |     yes     |   no   |            |
+| 15 | Low      | scRnaExpression_Fastq            |     yes     |   no   |            |
+| 16 | Low      | DnaWgsVar_Fastq                  |     yes     |   no   |            |
+| 17 | Low      | RnaCaptureVar_Fastq              |     yes     |   no   |            |
