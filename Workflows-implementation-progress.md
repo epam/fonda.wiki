@@ -5,8 +5,8 @@
 | #  | Priority | Workflow                         | Implemented | Tested | Documented |
 |----|----------|----------------------------------|-------------|--------|------------|
 | 1  | High     | scRnaExpression_CellRanger_Fastq |     yes     |   yes  |[SCRnaExpressionCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/SCRnaExpressionCellRangerFastqWorkflow.md)|
-| 2  | High     | scImmuneProfile_CellRanger_Fastq |     yes     |   yes  | [SCRnaExpressionCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/SCImmuneProfileCellRangerFastqWorkflow.md)|
-| 3  | High     | RnaExpression_Fastq              |     yes     |   yes  |[SCRnaExpressionCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaExpressionFastqWorkflow.md)|
+| 2  | High     | scImmuneProfile_CellRanger_Fastq |     yes     |   yes  | [SCImmuneProfileCellRangerFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/SCImmuneProfileCellRangerFastqWorkflow.md)|
+| 3  | High     | RnaExpression_Fastq              |     yes     |   yes  |[RnaExpressionFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaExpressionFastqWorkflow.md)|
 | 4  | High     | DnaAmpliconVar_Fastq             |     yes     |   yes  |            |
 | 5  | High     | DnaCaptureVar_Fastq              |     yes     |   95%  |            |
 | 6  | Low      | RnaFusion_Fastq                  |     yes     |   30%  |            |
