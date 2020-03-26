@@ -10,13 +10,13 @@
 | 4  | High     | DnaAmpliconVar_Fastq             |     yes     |   yes  |            |
 | 5  | High     | DnaCaptureVar_Fastq              |     yes     |   95%  |            |
 | 6  | Low      | RnaFusion_Fastq                  |     yes     |   yes  |[RnaFusionFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaFusionFastqWorkflow.md)|
-| 7  | Low      | RnaExpressionBamWorkflow         |     yes     |   50%  |            |
+| 7  | Low      | RnaExpression_Bam                |     yes     |   50%  |            |
 | 8  | Low      | DnaAmpliconVar_Bam               |     yes     |   no   |            |
 | 9  | Low      | DnaCaptureVar_Bam                |     yes     |   no   |            |
 | 10 | Low      | DnaWgsVar_Bam                    |     yes     |   10%  |            |
 | 11 | Low      | Bam2Fastq                        |     yes     |   yes  |[Bam2FastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/Bam2FastqWorkflow.md)|
 | 12 | Low      | TcrRepertoire_Fastq              |     yes     |   90%  |            |
-| 13 | Low      | HlaTyping_Fastq                  |     yes     |   90%  |            |
+| 13 | Low      | HlaTyping_Fastq                  |     yes     |   yes  |[HlaTypingFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/HlaTypingFastqWorkflow.md)            |
 | 14 | Low      | scRnaExpression_Bam              |     yes     |   50%  |            |
 | 15 | Low      | scRnaExpression_Fastq            |     yes     |   no   |            |
 | 16 | Low      | DnaWgsVar_Fastq                  |     yes     |   no   |            |
