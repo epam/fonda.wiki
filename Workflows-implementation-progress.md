@@ -13,11 +13,11 @@
 | 7  | Low      | RnaExpression_Bam                |     yes     |   yes  |[RnaExpressionBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaExpressionBamWorkflow.md)           |
 | 8  | Low      | DnaAmpliconVar_Bam               |     yes     |   yes  |[DnaAmpliconVarBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaAmpliconVarBamWorkflow.md)          |
 | 9  | Low      | DnaCaptureVar_Bam                |     yes     |   yes  |[DnaCaptureVarBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaCaptureVarBamWorkflow.md)|
-| 10 | Low      | DnaWgsVar_Bam                    |     yes     |   yes  |[DnaWgsVarBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaWgsVar_BamWorkflow.md)              |
+| 10 | Low      | DnaWgsVar_Bam                    |     yes     |   yes  |[DnaWgsVarBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaWgsVarBamWorkflow.md)              |
 | 11 | Low      | Bam2Fastq                        |     yes     |   yes  |[Bam2FastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/Bam2FastqWorkflow.md)|
 | 12 | Low      | TcrRepertoire_Fastq              |     yes     |   yes  |[TcrRepertoireFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/TcrRepertoireFastqWorkflow.md)         |
 | 13 | Low      | HlaTyping_Fastq                  |     yes     |   yes  |[HlaTypingFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/HlaTypingFastqWorkflow.md)             |
 | 14 | Low      | scRnaExpression_Bam              |     yes     |   yes  |[ScRnaExpressionBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/ScRnaExpressionBamWorkflow.md)         |
 | 15 | Low      | scRnaExpression_Fastq            |     yes     |   yes  |[ScRnaExpressionFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/ScRnaExpressionFastqWorkflow.md)       |
-| 16 | Low      | DnaWgsVar_Fastq                  |     yes     |   yes  |            |
+| 16 | Low      | DnaWgsVar_Fastq                  |     yes     |   yes  |DnaWgsVarFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaWgsVarFastqWorkflow.md)            |
 | 17 | Low      | RnaCaptureVar_Fastq              |     yes     |   yes  |[RnaCaptureVarFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaCaptureVarFastqWorkflow.md)         |
