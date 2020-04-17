@@ -19,5 +19,5 @@
 | 13 | Low      | HlaTyping_Fastq                  |     yes     |   yes  |[HlaTypingFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/HlaTypingFastqWorkflow.md)             |
 | 14 | Low      | scRnaExpression_Bam              |     yes     |   yes  |[ScRnaExpressionBamWorkflow](https://github.com/epam/fonda/blob/develop/doc/ScRnaExpressionBamWorkflow.md)         |
 | 15 | Low      | scRnaExpression_Fastq            |     yes     |   yes  |[ScRnaExpressionFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/ScRnaExpressionFastqWorkflow.md)       |
-| 16 | Low      | DnaWgsVar_Fastq                  |     yes     |   yes  |DnaWgsVarFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaWgsVarFastqWorkflow.md)            |
+| 16 | Low      | DnaWgsVar_Fastq                  |     yes     |   yes  |[DnaWgsVarFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/DnaWgsVarFastqWorkflow.md)            |
 | 17 | Low      | RnaCaptureVar_Fastq              |     yes     |   yes  |[RnaCaptureVarFastqWorkflow](https://github.com/epam/fonda/blob/develop/doc/RnaCaptureVarFastqWorkflow.md)         |
